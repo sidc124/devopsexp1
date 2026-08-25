@@ -12,7 +12,7 @@ pipeline {
             steps { checkout scm }
         }
         stage('Install dependencies') {
-            steps { bat 'npm install' }
+            steps { bat 'npm ci' }
         }
         stage('Build application') {
             steps { bat 'npm run build' }
